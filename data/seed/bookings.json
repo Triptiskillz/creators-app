@@ -1,0 +1,216 @@
+{
+  "u_1": {
+    "setUp": true,
+    "availability": {
+      "hours": {
+        "Monday": [
+          [
+            600,
+            780
+          ],
+          [
+            900,
+            1080
+          ]
+        ],
+        "Tuesday": [
+          [
+            600,
+            780
+          ],
+          [
+            840,
+            1080
+          ]
+        ],
+        "Wednesday": [
+          [
+            600,
+            1080
+          ]
+        ],
+        "Thursday": [
+          [
+            660,
+            780
+          ],
+          [
+            840,
+            1080
+          ]
+        ],
+        "Friday": [
+          [
+            600,
+            960
+          ]
+        ],
+        "Saturday": [
+          [
+            660,
+            840
+          ]
+        ],
+        "Sunday": []
+      },
+      "enabled": {
+        "Monday": true,
+        "Tuesday": true,
+        "Wednesday": true,
+        "Thursday": true,
+        "Friday": true,
+        "Saturday": true,
+        "Sunday": false
+      },
+      "unavailable": [
+        {
+          "id": "travel",
+          "start": "2026-10-15",
+          "end": "2026-10-18",
+          "note": "Travelling"
+        }
+      ],
+      "rules": {
+        "breakBetween": "15 min",
+        "notice": "24 hours",
+        "bookAhead": "30 days ahead"
+      },
+      "timezone": "Asia/Kolkata (IST)",
+      "prices": {
+        "video": 1500,
+        "voice": 800,
+        "videoOn": true,
+        "voiceOn": true
+      }
+    },
+    "stats": [
+      {
+        "label": "Total live streams",
+        "value": "1,000",
+        "delta": "+12"
+      },
+      {
+        "label": "Total video calls",
+        "value": "1,000",
+        "delta": "+12"
+      },
+      {
+        "label": "Total audio calls",
+        "value": "1,000",
+        "delta": "+12"
+      },
+      {
+        "label": "Total bookings",
+        "value": "1,000",
+        "delta": "+12"
+      }
+    ],
+    "summary": {
+      "brandRequests": 2,
+      "earned": 24300,
+      "earnedDelta": "+18% vs September",
+      "month": "Oct",
+      "aiBrands": [
+        "Zomato",
+        "Lenskart"
+      ]
+    },
+    "requests": [
+      {
+        "id": "priya",
+        "name": "Priya Sharma",
+        "first": "Priya",
+        "handle": "@priya.wellness",
+        "note": "First-time booking",
+        "type": "Video",
+        "duration": 30,
+        "price": 1500,
+        "date": "Thu, Oct 8",
+        "day": {
+          "label": "THU",
+          "num": 8
+        },
+        "time": "4:00 – 4:30 PM",
+        "start": "4:00 PM",
+        "respondIn": "22h",
+        "conflict": "1 other request for this time · the first one you accept gets the slot",
+        "since": "Aug 2026",
+        "quote": "Excited to chat about my wellness routine — first time booking!",
+        "message": "Excited to chat about my wellness routine — first time booking! I'd love tips on building a morning habit."
+      },
+      {
+        "id": "rohan",
+        "name": "Rohan Mehta",
+        "first": "Rohan",
+        "handle": "@rohan.lifts",
+        "note": "Booked 2 calls before",
+        "type": "Voice",
+        "duration": 15,
+        "price": 800,
+        "date": "Fri, Oct 9",
+        "day": {
+          "label": "FRI",
+          "num": 9
+        },
+        "time": "11:00 – 11:15 AM",
+        "start": "11:00 AM",
+        "respondIn": "40h",
+        "since": "Mar 2026",
+        "quote": "Quick fitness Q&A, following up on your last reel.",
+        "message": "Quick fitness Q&A, following up on your last reel."
+      }
+    ],
+    "upcoming": [
+      {
+        "id": "kabir",
+        "name": "Kabir Singh",
+        "type": "Video",
+        "duration": 30,
+        "price": 1500,
+        "day": {
+          "label": "TODAY",
+          "num": 5
+        },
+        "time": "4:00 – 4:30 PM",
+        "today": true
+      },
+      {
+        "id": "ananya",
+        "name": "Ananya Rao",
+        "type": "Voice",
+        "duration": 15,
+        "price": 800,
+        "day": {
+          "label": "WED",
+          "num": 7
+        },
+        "time": "6:00 – 6:15 PM"
+      },
+      {
+        "id": "meera",
+        "name": "Meera Iyer",
+        "type": "Video",
+        "duration": 30,
+        "price": 1500,
+        "day": {
+          "label": "SAT",
+          "num": 10
+        },
+        "time": "12:00 – 12:30 PM"
+      }
+    ],
+    "bookedCalls": [
+      {
+        "name": "Ananya Rao",
+        "date": "2026-10-21",
+        "label": "Wed, Oct 21 · 6:00 PM · Voice"
+      },
+      {
+        "name": "Mamaearth",
+        "date": "2026-10-22",
+        "label": "Thu, Oct 22 · 2:00 PM · Video"
+      }
+    ],
+    "declined": []
+  }
+}

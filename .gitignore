@@ -1,0 +1,9 @@
+node_modules
+.next
+.vercel
+.env*.local
+out
+.env*
+# Real accounts and bookings stay local; data/seed/ has the sample data
+/data/users.json
+/data/bookings.json

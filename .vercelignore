@@ -1,0 +1,7 @@
+Bookings.png
+out
+.next
+node_modules
+*.docx
+.env*
+.vercel

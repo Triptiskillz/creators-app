@@ -1,0 +1,14 @@
+[
+  {
+    "id": "u_1",
+    "email": "aanya@example.com",
+    "passwordHash": "c69462dbf69c13cfce702fa8f57c0c51:d741f1e7bc6f29e1a0dc374e8b9a9c1c1389fff620d26d2dd76bd5c4c4c1e40c0aeb9eb93bc1771aae4de2f8e8a3e6efde4e8768a37c1e4538fbf724444c6043",
+    "profile": {
+      "first": "Aanya",
+      "last": "Kapoor",
+      "username": "aanya",
+      "avatar": null
+    },
+    "createdAt": "2026-10-01T09:00:00.000Z"
+  }
+]
